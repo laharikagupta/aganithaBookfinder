@@ -1,73 +1,41 @@
-# Welcome to your Lovable project
+Open Book Buddy
 
-## Project info
+**Open Book Buddy** is a simple and smart **Book Finder Application** built for **Alex**, a college student who loves discovering and reading books.  
+The app allows users to search for books by title and instantly view useful details like the book cover, author name, and first publish year — all powered by the Open Library API.
 
-**URL**: https://lovable.dev/projects/9b0aa028-2ada-4b81-8e80-6e4c19432c59
+User Persona
 
-## How can I edit this code?
+Name: Alex  
+Occupation: College Student  
+Need: Alex wants to easily search and explore books by title, see book details, and discover new reads.
 
-There are several ways of editing your application.
 
-**Use Lovable**
+Features
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9b0aa028-2ada-4b81-8e80-6e4c19432c59) and start prompting.
+✅ Search for books by title  
+✅ Displays book cover, author name, and publish year  
+✅ Fetches real-time data from the Open Library API  
+✅ Responsive and user-friendly UI  
+✅ Built with clean modular React components  
 
-Changes made via Lovable will be committed automatically to this repo.
+ Tech Stack
 
-**Use your preferred IDE**
+| Tool | Purpose |
+|------|----------|
+| ⚛️ **React + Vite** | Frontend Framework |
+| 🎨 **Tailwind CSS** | Styling |
+| 🌐 **Open Library API** | Book Data Source |
+| ⚙️ **TypeScript** | Type Safety |
+| 🧩 **ShadCN UI Components** | Reusable UI Elements |
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Live Demo
 
-Follow these steps:
+🔗 **Try it here:** [Open Book Buddy App](https://74nmsn-8083.csb.app/)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 🧰 How to Run Locally
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/9b0aa028-2ada-4b81-8e80-6e4c19432c59) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/laharikagupta/aganithaBookfinder/open-book-buddy.git
